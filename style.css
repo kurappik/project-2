@@ -1,0 +1,450 @@
+body {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 24px;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    padding-right: 44px;
+    background-color: rgba(71, 157, 174, 1.00);
+}
+
+button {
+    border: none;
+    font-family: "Roboto", sans-serif;
+    font-size: 16px;
+    color: rgb(0, 0, 0);
+    background-color:rgba(71, 157, 174, 1.00);
+    margin-right: 44px;
+    margin-left: 14px;
+}
+
+.first {
+    background-image: url(./images/Rectangle\ \(3\).png);
+    background-size: 100%;
+
+}
+
+.health{
+    font-family: "Roboto", sans-serif;
+    font-size: 60px;
+    color: rgb(255, 255, 255);
+    margin-left: 113px;
+   padding-top: 94px;
+}
+
+.Gum{
+    font-family: "Roboto", sans-serif;
+    font-size: 23px;
+    color: rgb(255, 255, 255);
+    margin-left: 113px;
+    padding-top: 17px;
+    margin-bottom: 60px;
+    line-height: 32px;
+}
+
+.Shop{
+    font-family: "Roboto", sans-serif;
+    font-size: 19px;
+    color: rgb(255, 255, 255);
+    margin-right: 44px;
+    margin-left: 113px;
+    padding: 17px 102px;
+    background-color: black;
+}
+
+.cookies{
+    padding-top: 300px;
+    padding-bottom: 50px;
+}
+
+.cookies img{
+    width: 100%;
+}
+
+.green{
+    height: 130px;
+    background-color: rgba(240, 250, 247, 1.00);
+}
+
+.white{
+    display: block;
+    text-align: center;
+    align-items: center;
+    margin-bottom: 150px;
+}
+
+.game{
+    margin-top: 77px;
+    font-family: "Roboto", sans-serif;
+    font-size: 40px;
+    color: rgb(0, 0, 0);
+}
+
+.products{
+    font-family: "Roboto", sans-serif;
+    font-size: 20px;
+    color: rgb(0, 0, 0);
+    margin-top: 30px;
+    line-height: 35px;
+}
+
+.small{
+    font-family: "Roboto", sans-serif;
+    font-size: 40px;
+    color: rgb(0, 0, 0);
+}
+
+.right-products{
+    font-family: "Roboto", sans-serif;
+    font-size: 20px;
+    color: rgb(0, 0, 0);
+    margin-bottom: 50px;
+    margin-top: 50px;
+}
+
+
+.tree-img img{
+    width: 100%;
+}
+
+.blue{
+    background-color: rgba(0, 84, 102, 1.00);
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    position: relative;
+    padding-bottom: 100px;
+}
+
+.volna{
+    position: absolute;
+    top: -50px;
+}
+
+.volna > img{
+    width: 100%;
+}
+
+
+.blue > img {
+    width: 800px;
+    margin-top: 80px;
+}
+
+.energy{
+    font-family: "Roboto", sans-serif;
+    font-size: 60px;
+    color: rgb(246, 249, 229);
+}
+
+.srecially{
+    font-family: "Roboto", sans-serif;
+    font-size: 17px;
+    color: rgb(246, 249, 229);
+    line-height: 30px;
+}
+
+.peppermint{
+    font-family: "Roboto", sans-serif;
+    font-size: 15px;
+    color: rgb(246, 249, 229);
+    padding-left: 110px;
+    background-image: url(./images/Frame\ \(8\).png);
+    padding-top: 7px;
+    background-size: 150%;
+    padding-bottom: 7px;
+    margin-bottom: 70px;
+}
+
+.shop_ramka{
+    font-family: "Roboto", sans-serif;
+    font-size: 19px;
+    color: rgb(246, 249, 229);
+    padding: 17px 102px;
+    background-color:rgba(0, 84, 102, 1.00);
+    border-color: rgb(246, 249, 229);
+    border-style:solid;
+}
+
+.yellow{
+    background-color: rgba(247, 216, 191, 1.00);
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly; 
+    padding-bottom: 200px;
+    position: relative;
+}
+
+.volna2{
+    position: absolute;
+    top: -30px;
+}
+
+.volna2 > img{
+    width: 100%;
+}
+
+.calm{
+    font-family: "Roboto", sans-serif;
+    font-size: 60px;
+    color: rgb(196, 123, 89);
+    margin-top: 200px;
+
+}
+
+.yellow > img {
+    width: 800px;
+    margin-top: 80px;
+}
+
+.gaba{
+    font-family: "Roboto", sans-serif;
+    font-size: 19px;
+    color: rgb(196, 123, 89);
+    line-height: 30px;
+}
+
+.ginger{
+    font-family: "Roboto", sans-serif;
+    font-size: 15px;
+    color: rgb(196, 123, 89);
+    padding-left: 110px;
+    padding-top: 7px;
+    background-size: 150%;
+    padding-bottom: 7px;
+    margin-bottom: 70px;
+    background-image: url(./images/Frame\ \(10\).png);
+}
+
+.yellow_shop{
+    font-family: "Roboto", sans-serif;
+    font-size: 19px;
+    color: rgb(196, 123, 89);
+    padding: 17px 102px;
+    background-color:rgba(247, 216, 191, 1.00);
+    border-color: rgb(196, 123, 89);
+    border-style:solid;
+}
+
+.white_screen{
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly; 
+    padding-bottom: 100px;
+}
+
+.white_screen > img {
+    width: 600px;
+    margin-top: 200px;
+}
+
+.ideal{
+    font-family: "Roboto", sans-serif;
+    font-size: 60px;
+    color: rgb(0, 0, 0);
+    margin-top: 200px;
+}
+
+.days{
+    font-family: "Roboto", sans-serif;
+    font-size: 19px;
+    color: rgb(0, 0, 0);
+    line-height: 30px;
+    margin-bottom: 50px;
+}
+
+.white_shop{
+    font-family: "Roboto", sans-serif;
+    font-size: 19px;
+    color: rgb(0, 0, 0);
+    padding: 17px 102px;
+    background-color:rgb(255, 255, 255);
+    border-color: rgb(0, 0, 0);
+    border-style:solid;
+}
+
+.green_screen{
+    background-color: rgba(241, 250, 246, 1.00);
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly; 
+    padding-bottom: 200px;
+}
+
+.green_screen > img {
+    width: 600px;
+    margin-top: 100px;
+}
+
+.zone{
+    font-family: "Roboto", sans-serif;
+    font-size: 50px;
+    color: rgb(0, 0, 0);
+    margin-top: 200px;
+}
+
+.green_shop{
+    font-family: "Roboto", sans-serif;
+    font-size: 19px;
+    color: rgb(0, 0, 0);
+    padding: 17px 102px;
+    background-color:rgba(241, 250, 246, 1.00);
+    border-color: rgb(0, 0, 0);
+    border-style:solid;
+}
+
+.run{
+    font-family: "Roboto", sans-serif;
+    font-size: 19px;
+    color: rgb(0, 0, 0);
+    line-height: 30px;
+    margin-bottom: 70px;
+}
+
+.pink_screen{
+    background-color: rgba(252, 242, 240, 1.00);
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; 
+    padding-bottom: 100px;
+}
+
+.mission{
+    font-family: "Roboto", sans-serif;
+    font-size: 50px;
+    color: rgb(0, 0, 0);
+    margin-top: 200px;
+}
+
+.pink_screen > img{
+    width: 600px;
+    margin-top: 100px;
+}
+
+.pink_text{
+    margin-left: 250px;
+}
+
+.neuro{
+    font-family: "Roboto", sans-serif;
+    font-size: 19px;
+    color: rgb(0, 0, 0);
+    line-height: 30px;
+}
+
+.pink_shop{
+    font-family: "Roboto", sans-serif;
+    font-size: 19px;
+    color: rgb(0, 0, 0);
+    padding-right: 70px;
+    padding-bottom: 20px;
+    border-color: rgb(0, 0, 0);
+    border-bottom-style: solid;
+}
+
+.natural_text{
+    margin-left: 100px;
+}
+
+.natural_screen{
+    background-color: rgba(100, 186, 161, 1.00);
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; 
+    padding-bottom: 200px;
+    position: relative;
+}
+
+.natural_screen > img{
+    position: absolute;
+    right: 150px;
+}
+
+.volna3{
+    position: absolute;
+    top: -90px;
+}
+
+.volna3 > img{
+    width: 100%;
+}
+
+.science{
+    font-family: "Roboto", sans-serif;
+    font-size: 50px;
+    color: rgb(255, 255, 255);
+    margin-top: 200px;
+    margin-bottom: 30px;
+}
+
+.gone{
+    font-family: "Roboto", sans-serif;
+    font-size: 19px;
+    color: rgb(255, 255, 255);
+    line-height: 30px;
+}
+
+.natural_screen > img{
+    width: 700px;
+}
+
+.text_screen{
+    text-align: center;
+    margin-bottom: 150px;
+}
+
+.doing{
+    font-family: "Roboto", sans-serif;
+    font-size: 50px;
+    color: rgb(0, 0, 0);
+    margin-top: 100px;   
+}
+
+.share{
+    font-family: "Roboto", sans-serif;
+    font-size: 19px;
+    color: rgb(0, 0, 0);
+}
+
+.natural_shop{
+    font-family: "Roboto", sans-serif;
+    font-size: 19px;
+    color: rgba(10, 100, 74, 1.00);
+    padding-right: 70px;
+    padding-bottom: 20px;
+    border-color: rgba(10, 100, 74, 1.00);
+    border-bottom-style: solid;
+}
+
+.last{
+    background-image: url(./images/Rectangle\ \(11\).png);
+    background-size: 100%;
+    height: 730px;
+}
+
+.refresh{
+    padding-top: 200px;
+    margin-left: 130px;
+    font-family: "Roboto", sans-serif;
+    font-size: 50px;
+    color: rgb(255, 255, 255);
+}
+
+.get{
+    font-family: "Roboto", sans-serif;
+    font-size: 19px;
+    color: rgb(255, 255, 255);
+    margin-right: 44px;
+    margin-left: 113px;
+    padding: 17px 102px;
+    background-color: black;   
+}
